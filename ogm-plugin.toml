@@ -1,0 +1,7 @@
+# What this plugin is and what its releases contain. Format: docs/RELEASES.md of ogm-sdk.
+# tests/release.rs compares it with the plugin's own manifest.
+id = "logitech"
+name = "Logitech (HID++)"
+description = "Logitech HID++ 2.0 mice, keyboards and headsets, on a cable, Bluetooth or a receiver: whatever the device reports it can do"
+usb_ids = ["046d"]
+platforms = ["linux-x86_64", "windows-x86_64"]

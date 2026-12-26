@@ -1,0 +1,27 @@
+[package]
+name = "ogm-hidpp"
+description = "Logitech HID++ 2.0 protocol (transport-agnostic)"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT"
+authors = ["OpenGearManager contributors"]
+repository = "https://github.com/OpenGearManager/ogm-plugin-logitech"
+publish = false
+
+[features]
+# Simulated HID++ devices for tests of code that uses this crate.
+sim = []
+
+[dependencies]
+thiserror = "2"
+tracing = "0.1"
+
+[dev-dependencies]
+ogm-hidpp = { path = ".", features = ["sim"] }
+
+[lints.rust]
+unsafe_code = "deny"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
